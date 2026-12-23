@@ -1,4 +1,4 @@
-# Drawing Fundamentals
+# Drawing Toolkit
 
 Six drawing lessons done with pen and paper, and two 3D practice tools to draw from.
 

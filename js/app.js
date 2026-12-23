@@ -9,7 +9,7 @@ const pages = n => n + (n === 1 ? ' page' : ' pages'), COVER = { lines: 'lanes-4
 const img = (n, alt, lazy = true) => `<img src="pic/${n}.webp" alt="${esc(alt)}" width="1200" height="800"${lazy ? ' loading="lazy"' : ''}>`;
 
 /* ---------- pages ticked off: how many per exercise, kept in this browser ---------- */
-const KEY = 'drawing-lessons-1'; let done = {};
+const KEY = 'drawing-toolkit'; let done = {};
 try { done = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch {}
 const say = t => { $('note').textContent = t; $('note').hidden = !t; };
 const count = e => Math.max(0, Math.min(e.n, done[e.id] | 0)), full = e => count(e) >= e.n;
@@ -31,7 +31,7 @@ const frame = (s, body) => `<div class="wrap">${s.l ? toc(s.l, s.id) : '<div></d
 
 /* ---------- pages ---------- */
 const V = {
-  home: () => `<section class="hello"><h1 tabindex="-1">Drawing Fundamentals</h1><p>Six lessons done with pen and paper, and two practice tools to draw from. Each lesson sets a fixed number of pages. Fill them, tick them off and move on.</p><a class="btn" id="cont" href="#start"></a></section>
+  home: () => `<section class="hello"><h1 tabindex="-1">Drawing Toolkit</h1><p>Six lessons done with pen and paper, and two practice tools to draw from. Each lesson sets a fixed number of pages. Fill them, tick them off and move on.</p><a class="btn" id="cont" href="#start"></a></section>
    <div class="tools"><a href="#faces" style="--c:#7d8c68;--on:#000">${img('shapes-1', 'A plaster head lit from one side', false)}<div><h2>Faces</h2><p>Twelve heads to turn, light and simplify.</p></div></a><a href="#objects" style="--c:#b9684a;--on:#000">${img('two-1', 'A block, a cylinder and a ball on a table', false)}<div><h2>Objects</h2><p>Spheres, cubes, cones and small set-ups, under the same movable light.</p></div></a></div>
    <section class="warm" id="warm" hidden></section>
    <section class="sec"><h2>Lessons</h2><ol class="les">${COURSE.map(l => `<li><a href="#${l.id}" tabindex="-1" aria-hidden="true">${img(COVER[l.id], '')}</a><h3><a href="#${l.id}">${l.no}. ${l.title}</a></h3><p>${l.blurb}</p><ul>${l.ex.map(e => `<li><a href="#${e.id}">${e.name}</a>${state(e)}</li>`).join('')}</ul></li>`).join('')}</ol></section>
@@ -80,7 +80,7 @@ function route() {
   live?.stop(); live = null; r.setProperty('--c', c); r.setProperty('--on', onc(c)); $('tool').hidden = !tool; $('page').hidden = tool; $('tool').replaceChildren();
   if (tool) openTool(id, qs); else { $('page').innerHTML = s ? V[s.k || s.id](s) : V.home(); warm(); cont(); }
   document.querySelectorAll('.top nav a').forEach(a => { (tool ? a.dataset.n === id : a.dataset.n === '') ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'); });
-  document.title = (tool ? (id === 'faces' ? 'Faces' : 'Objects') + ' – ' : s ? s.t + ' – ' : '') + 'Drawing Fundamentals';
+  document.title = (tool ? (id === 'faces' ? 'Faces' : 'Objects') + ' – ' : s ? s.t + ' – ' : '') + 'Drawing Toolkit';
   if (!first) { scrollTo(0, 0); document.querySelector('main:not([hidden]) h1')?.focus({ preventScroll: true }); } first = false;
 }
 addEventListener('hashchange', route);
