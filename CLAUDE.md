@@ -17,10 +17,11 @@ Plain HTML, CSS and JavaScript, no build step and no dependencies to install. Se
 ## Lessons
 
 - They follow Drawabox's structure: a short reading page, a homework page with a set number of pages, then one page per exercise with numbered steps, why to do it, what to aim for, common mistakes and an example page.
-- The writing, exercises and pictures are original. Don't copy text or images from Drawabox or any other course; link to it instead.
+- The writing and pictures are original. Don't copy text or images from Drawabox or any other course; link to it instead.
+- Credit every course, book or person a lesson draws on: add it to that lesson's `src` in `js/lessons.js`, and check the link opens. Link books to a publisher or shop, not to scans.
 - Write plainly, in Irish/British spelling, speaking to someone who has been drawing for a few years.
 - All text is in `js/lessons.js`. An exercise's `id` is its URL, its picture names and the key its ticks are saved under, so renaming one breaks links and loses ticks.
-- Ids are shared by lessons and exercises and must be unique. `start`, `fifty`, `faces`, `objects` and anything ending in `-homework` are taken.
+- Ids are shared by lessons and exercises and must be unique. `fifty`, `faces`, `objects` and anything ending in `-homework` are taken.
 - Every step, mistake and example page needs its picture: `pic/<id>-1.webp`, `pic/<id>-m1.webp`, `pic/<id>-page.webp`. Reading pages use `pic/read-<lesson>-1.webp`. A new lesson also needs an entry in `COVER` in `js/app.js`.
 
 ## Pictures
@@ -43,4 +44,4 @@ Plain HTML, CSS and JavaScript, no build step and no dependencies to install. Se
 
 ## Tried and dropped
 
-Don't bring these back unless asked: a sketch log, rating your own work, a box checker, a "draw the shadows yourself" exercise, and lesson figures that stay fixed while the text scrolls.
+Don't bring these back unless asked: a sketch log, rating your own work, a box checker, a "draw the shadows yourself" exercise, a "Before you start" page, and lesson figures that stay fixed while the text scrolls.

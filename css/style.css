@@ -38,6 +38,8 @@ a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:2px}button
 .p{margin-top:2.75rem;max-width:40em;display:grid;gap:12px}.p h2{font-size:1.4rem}.p ol,.p ul{padding-left:1.2em}.p li{margin-bottom:6px}
 .part{margin-top:3.5rem;padding-top:1rem;border-top:3px solid var(--ink)}.part>h2{font-size:2.1rem}.part .b:first-of-type{margin-top:28px}
 .eg{margin-top:18px}.eg img{width:100%}.eg figcaption{margin-top:10px;max-width:40em}
+.src{margin-top:3.5rem;padding-top:1rem;border-top:3px solid var(--ink)}.src h2,.srcs h3{font-size:1.15rem;margin-bottom:.35rem}.src ul,.srcs ul{list-style:none}.src li,.srcs li{padding:.3rem 0}.src+.nx{margin-top:2rem}
+.srcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:1.75rem 28px;margin-top:1.5rem}
 /* homework ticks */
 .hw{background:var(--soft);padding:22px 24px;margin-top:2.75rem;display:grid;gap:14px}.hw h2{font-size:1.4rem}
 .hwl{list-style:none;margin-top:1.5rem;border-top:3px solid var(--ink)}.hwl>li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 28px;align-items:center;border-bottom:1px solid var(--line);padding:18px 0}.hwl h2{font-size:1.4rem;margin-bottom:.25rem}.hwl p{color:var(--mute)}

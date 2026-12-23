@@ -1,7 +1,8 @@
 /* The course. Pictures live in pic/<exercise id>-<step>.webp, -m<mistake>, -page; lesson reading in pic/read-<lesson>-<n>.webp.
-   step: [title, html, optional setup to open in a practice tool] */
+   step: [title, html, optional setup to open in a practice tool]. src: [what it is, link], shown at the foot of the lesson and on the home page. */
 window.COURSE = [
-{ id: 'lines', c: '#d9a441', title: 'Lines and ellipses', blurb: 'Make one mark, on purpose, and have it land where you meant it to.', tool: 'a fineliner or ballpoint, and plain A4',
+{ id: 'lines', c: '#d9a441', src: [['Drawabox, Lesson 1: Lines, Ellipses and Boxes', 'https://drawabox.com/lesson/1'], ['Drawabox: Ghosted Lines', 'https://drawabox.com/lesson/1/ghostedlines'], ['Drawabox: Ghosted Planes', 'https://drawabox.com/lesson/1/ghostedplanes'], ['Ctrl+Paint: Drawing Shape, Contour', 'https://www.ctrlpaint.com/videos/drawing-shape-contour']],
+  title: 'Lines and ellipses', blurb: 'Make one mark, on purpose, and have it land where you meant it to.', tool: 'a fineliner or ballpoint, and plain A4',
   read: [
    ['Move from the shoulder', `<p>Your wrist can only swing a short arc. Your shoulder swings a long, nearly straight one. For anything longer than a thumb, lock the wrist, let the elbow float and pull the whole arm.</p><p>It’ll feel clumsy for a week or two. Keep the wrist for small details, where a short arc is useful.</p>`],
    ['Smooth comes before accurate', `<p>A line that wobbles exactly onto its target still looks unsure. A clean line that misses by a few millimetres looks like a decision, and nobody will ever see the dot you missed.</p><p>So when the two compete, choose smooth. Accuracy follows from repeating smooth lines. It doesn’t work the other way round.</p>`]],
@@ -36,7 +37,8 @@ window.COURSE = [
     wrong: [['Pointed ends', `<p>You slowed at the narrow turns. Keep the speed up all the way round, even if the loop gets bigger.</p>`], ['Leaning off the centre line', `<p>If the two halves don’t match, a cup built on it will look melted. Turn the page so the centre line runs straight away from you.</p>`], ['Floating in the lane', `<p>Without touching the edges there’s nothing to judge it by. Aim to brush both sides and accept the odd overshoot.</p>`]],
     page: 'Four or five lanes to a page.', more: [] }] },
 
-{ id: 'boxes', c: '#4b5f78', title: 'Boxes in space', blurb: 'Draw a box from any side, then cut it up and build on it.', tool: 'a fineliner, plus a coloured pen for checking',
+{ id: 'boxes', c: '#4b5f78', src: [['Drawabox: 250 Box Challenge', 'https://drawabox.com/lesson/250boxes'], ['Drawabox, Lesson 2: Contour Lines, Texture and Construction', 'https://drawabox.com/lesson/2'], ['Ctrl+Paint: Constructive Form, part 1', 'https://www.ctrlpaint.com/videos/constructive-form-pt-1'], ['Ctrl+Paint: Constructive Form, part 2', 'https://www.ctrlpaint.com/videos/constructive-form-pt-2'], ['Ctrl+Paint: Horizon Line and Viewpoint', 'https://www.ctrlpaint.com/videos/horizon-line-and-viewpoint'], ['moderndayjames: Perspective, on YouTube', 'https://www.youtube.com/playlist?list=PLCIGm6amaRzvTt8TGNekIOWBf7oHC6DA0'], ['Ernest Norling: Perspective Made Easy, book', 'https://www.barnesandnoble.com/w/perspective-made-easy-ernest-r-norling/1003376671']],
+  title: 'Boxes in space', blurb: 'Draw a box from any side, then cut it up and build on it.', tool: 'a fineliner, plus a coloured pen for checking',
   read: [
    ['Your eye level decides what you see', `<p>The horizon is simply the height of your eyes. A box below it shows you its top. A box above it shows its underside. If your eye level runs through the box, you see neither.</p><p>Settle this first and half of perspective is done.</p>`, ['objects', { id: 'cube', pitch: 24, yaw: -35, through: true }]],
    ['Edges that are parallel close in together', `<p>A box has three sets of edges. Uprights stay upright while you look straight ahead. The other two sets each close in on a point of their own, and for a box sitting on the floor both points are on your eye level.</p><p>You’ll rarely have those points on the page. What matters is that each set closes in <em>together</em>, and never spreads.</p>`, ['objects', { id: 'cube', pitch: 20, yaw: -40, extend: true, lens: 46 }]]],
@@ -70,7 +72,8 @@ window.COURSE = [
     wrong: [['Middles measured with a ruler', `<p>The far half of a wall looks narrower than the near half, so a ruler puts the middle too far back. Cross the corners.</p>`], ['Pieces that float', `<p>Anything you add needs a footprint on the surface below. Draw where it touches first.</p>`]],
     page: 'Four boxes, each cut and built on differently.', more: [] }] },
 
-{ id: 'forms', c: '#b9684a', title: 'Light on simple forms', blurb: 'Learn how light behaves on a ball and a box before you try it on a face.', tool: 'a soft pencil or brush pen, and the Objects tool',
+{ id: 'forms', c: '#b9684a', src: [['Ctrl+Paint: Form, Value and Light', 'https://www.ctrlpaint.com/videos/form-value-and-light'], ['Will Kemp: A Beginner’s Guide to Light and Shadow', 'https://willkempartschool.com/a-beginners-guide-to-shadow-light-part-1-drawing/'], ['Alphonso Dunn: Shading, on YouTube', 'https://www.youtube.com/playlist?list=PLhBKkQX9XSgf6zt8NbD1FNWTF6FLoRXZN']],
+  title: 'Light on simple forms', blurb: 'Learn how light behaves on a ball and a box before you try it on a face.', tool: 'a soft pencil or brush pen, and the Objects tool',
   read: [
    ['Two families', `<p>Every spot on a form either faces the light or doesn’t. Highlight, light and halftone all belong to the light family. The core of the shadow, the reflected light and the cast shadow belong to the shadow family.</p><p>The one rule: nothing in the shadow is as light as anything in the light.</p>`, ['objects', { id: 'sphere', la: 62, lc: 138, refl: .38 }]],
    ['The form makes the edge', `<p>On a cube the light stops dead at a corner. On a cylinder it fades across the curve. On the table, a shadow starts sharp beside the object and softens as it gets further away.</p><p>So the edge of a shadow tells the viewer what shape they’re looking at.</p>`, ['objects', { id: 'still', la: 66, lc: 140 }]]],
@@ -106,7 +109,8 @@ window.COURSE = [
     wrong: [['Reflected light too bright', `<p>The most common one of all. It looks bright only because it sits beside the core. Compare it with the halftone, not with its neighbour.</p>`], ['Dark all round the edge', `<p>That’s an outline, not light. The side facing the lamp should hardly have an edge at all.</p>`]],
     page: 'Four eggs or balls, each finished further than the last.', more: [] }] },
 
-{ id: 'figure', c: '#7f5a72', title: 'People in action', blurb: 'Get the movement and the weight down in under a minute.', tool: 'anything that makes a long line, and photos of people',
+{ id: 'figure', c: '#7f5a72', src: [['Steven Michael Hampton: Gesture Drawing, on YouTube', 'https://www.youtube.com/playlist?list=PLQOGKNmiKFwVNYwIlrUIlmGFT2QlB9hVz'], ['Kimon Nicolaides: The Natural Way to Draw, book', 'https://profilebooks.com/work/the-natural-way-to-draw/']],
+  title: 'People in action', blurb: 'Get the movement and the weight down in under a minute.', tool: 'anything that makes a long line, and photos of people',
   read: [
    ['Draw what they’re doing', `<p>These two figures have the same parts at the same sizes. One is a diagram of a person. The other is somebody doing something.</p><p>The difference is made in the first few seconds, so that’s what this lesson practises.</p>`],
    ['Three masses that don’t change shape', `<p>The head, ribcage and pelvis are the hard parts of the body. They tip and turn, but they don’t bend. All the bending happens in the neck and waist between them.</p><p>Place these three and most of the pose is already there.</p>`]],
@@ -130,7 +134,8 @@ window.COURSE = [
     wrong: [['Level shoulders and hips', `<p>This is how we remember people, not how they stand. Check both tilts against something level, like a door frame.</p>`], ['No feet', `<p>Running out of page is a planning problem. Mark the top of the head and the soles of the feet before anything else.</p>`]],
     page: 'Five poses to a page, two minutes each.', more: [['Your Art References site, for photos to work from', 'https://art-references.vercel.app/']] }] },
 
-{ id: 'head', c: '#3f7470', title: 'Building a head', blurb: 'A ball, a jaw and a centre line, from any angle.', tool: 'a pencil, and the Faces tool',
+{ id: 'head', c: '#3f7470', src: [['Andrew Loomis: Drawing the Head and Hands, book. The ball and jaw is his method', 'https://www.penguinrandomhouse.com/books/209826/drawing-the-head-and-hands-by-andrew-loomis/'], ['Proko: How to Draw the Head from Any Angle', 'https://proko.com/course-lesson/how-to-draw-the-head-from-any-angle/notes'], ['Proko: How to Draw the Head from Extreme Angles', 'https://www.proko.com/course-lesson/how-to-draw-the-head-from-extreme-angles/comments'], ['John Asaro: Planes of the Head, the original planes model', 'https://planesofthehead.com/about.php']],
+  title: 'Building a head', blurb: 'A ball, a jaw and a centre line, from any angle.', tool: 'a pencil, and the Faces tool',
   read: [
    ['A ball with the sides sliced off', `<p>Seen from the front a skull looks like an egg. From the side it’s nearly as deep as it is tall. So start with a ball, slice a flat side off it for the temple, and hang a jaw from the front.</p><p>The back of the head is the part everyone makes too small.</p>`, ['faces', { id: 'neutral', yaw: -90, pitch: 0 }]],
    ['Planes before features', `<p>Under the softness a head turns corners like a box does: front to side, forehead to brow, nose to cheek. If you know where the corners are, you know where the light will change.</p><p>Switch <b>Planes</b> on and off in the Faces tool to see it.</p>`, ['faces', { id: 'neutral', yaw: -34, planes: true }]]],
@@ -165,7 +170,8 @@ window.COURSE = [
     wrong: [['A level face on a tipped head', `<p>The outline tips but the eyes stay straight across. Draw the curved lines first and sit the features on them.</p>`], ['Both halves the same width', `<p>On a turned head, measure from the centre line to each edge. The far side is always less.</p>`]],
     page: 'Five views of one face, guide lines left in.', more: [] }] },
 
-{ id: 'light', c: '#7d8c68', title: 'Light on the head', blurb: 'Bring it together: shadow shapes on a real face.', tool: 'a soft pencil or brush pen, and the Faces tool',
+{ id: 'light', c: '#7d8c68', src: [['Proko: Portrait Drawing Fundamentals', 'https://www.proko.com/portrait'], ['Ctrl+Paint: Shadow Shapes', 'https://www.ctrlpaint.com/videos/shadow-shapes']],
+  title: 'Light on the head', blurb: 'Bring it together: shadow shapes on a real face.', tool: 'a soft pencil or brush pen, and the Faces tool',
   read: [
    ['Find the nose shadow first', `<p>The nose works like the pin on a sundial. Its shadow points away from the light, so one glance tells you how high the light is and which side it’s on.</p><p>Every other shadow on the face has to agree with it.</p>`, ['faces', { id: 'neutral', yaw: 0, pitch: 0, la: 58, lc: 130, zoom: 1.25, fy: -.12 }]],
    ['The lights have names', `<p>Portrait painters and photographers use the same few set-ups again and again. Learn these six and you’ll spot them everywhere.</p>`, ['faces', { id: 'neutral', yaw: 0, pitch: 0, la: 70, lc: 134 }]]],
@@ -200,3 +206,7 @@ window.COURSE = [
     page: 'Three faces to a page.', more: [] }] }];
 /* sits after the last lesson */
 window.CHALLENGE = { id: 'fifty', c: '#0d0d0f', name: '50 heads', n: 10, sum: 'Ten pages of five, spread over as long as you like.' };
+/* sources for the course as a whole, shown at the foot of the home page */
+window.SOURCES = [
+ ['The structure', [['Drawabox: all lessons', 'https://drawabox.com/lessons'], ['Drawabox, Lesson 0: warm-ups and how to use the course', 'https://drawabox.com/lesson/0/3'], ['Drawabox, Lesson 1: a homework page', 'https://drawabox.com/lesson/1/4']]],
+ ['The site', [['MakeHuman: the head shapes, CC0', 'http://www.makehumancommunity.org'], ['three.js: the 3D', 'https://threejs.org'], ['Gabarito: the typeface', 'https://fonts.google.com/specimen/Gabarito']]]];
