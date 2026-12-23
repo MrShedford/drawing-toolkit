@@ -31,6 +31,7 @@ GitHub Pages, from the root of `main`: **Settings → Pages → Deploy from a br
 | `pic/`, `img/` | Lesson pictures and tool thumbnails |
 | `heads/` | Head shapes: shared triangles in `topology.json`, one file per head |
 | `tools/` | Scripts that draw the pictures, see `tools/make_pictures.py` |
+| `CLAUDE.md` | Notes for working on this with Claude |
 
 An exercise with id `nine` uses `pic/nine-1.webp` and so on for its steps, `pic/nine-m1.webp` for its mistakes and `pic/nine-page.webp` for its example page.
 
