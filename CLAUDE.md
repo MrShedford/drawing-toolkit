@@ -37,7 +37,7 @@ Plain HTML, CSS and JavaScript, no build step and no dependencies to install. Se
 
 ## Design
 
-- Matches Art References (`MrShedford/ArtReferences`, `src/styles`): Gabarito, white, square corners, and colour only from the lesson or the pictures.
+- Matches Art References (`MrShedford/ArtReferences`, `src/styles`): Open Sans, white, square corners, and colour only from the lesson or the pictures.
 - Only use its type sizes: .85, .9, 1, 1.15, 1.4, 1.6, 2.1 and 2.5rem. Weights 400, 600 and 700. Headings at -.02em.
 - Use the colour variables at the top of `css/style.css`, and check both light and dark themes.
 - Check contrast (4.5:1 for text), keyboard focus and narrow screens.

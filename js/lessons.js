@@ -209,4 +209,4 @@ window.CHALLENGE = { id: 'fifty', c: '#0d0d0f', name: '50 heads', n: 10, sum: 'T
 /* sources for the course as a whole, shown at the foot of the home page */
 window.SOURCES = [
  ['The structure', [['Drawabox: all lessons', 'https://drawabox.com/lessons'], ['Drawabox, Lesson 0: warm-ups and how to use the course', 'https://drawabox.com/lesson/0/3'], ['Drawabox, Lesson 1: a homework page', 'https://drawabox.com/lesson/1/4']]],
- ['The site', [['MakeHuman: the head shapes, CC0', 'http://www.makehumancommunity.org'], ['three.js: the 3D', 'https://threejs.org'], ['Gabarito: the typeface', 'https://fonts.google.com/specimen/Gabarito']]]];
+ ['The site', [['MakeHuman: the head shapes, CC0', 'http://www.makehumancommunity.org'], ['three.js: the 3D', 'https://threejs.org'], ['Open Sans: the typeface', 'https://fonts.google.com/specimen/Open+Sans']]]];

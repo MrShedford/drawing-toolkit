@@ -38,7 +38,7 @@ with sync_playwright() as p:
     for f in ("vendor/three.min.js", "js/studio.js", "tools/scenes.js"):
         page.add_script_tag(path=str(ROOT / f))
     page.add_script_tag(content="\n".join((ROOT / f).read_text(encoding="utf-8") for f in ("tools/figs.js", "tools/pics.js")) + "\nwindow.PICS=PICS;window.thumbs=thumbs;")
-    page.evaluate("document.fonts.load('600 40px Gabarito')")
+    page.evaluate("document.fonts.load('600 40px \"Open Sans\"')")
     if pattern in (".", "thumbs"):
         for name, url in page.evaluate("async()=>{const o=await thumbs(),r={};for(const k in o)r[k]=o[k].toDataURL('image/webp',.86);return r}").items():
             write("img", name, url)

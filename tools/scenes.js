@@ -53,7 +53,7 @@ window.Perspective = function (el, S, ontouch) {
     if (S.others > .01) { g.globalAlpha = 1; const all = [[[-2.0, 0, -2.4], [1, .8, 1.2], S.turn * .4 + 20], [[2.1, 0, -3.2], [.9, 2.7, .9], S.turn * .6 - 28], [[1.55, 0, .1], [.55, .4, .55], S.turn + 52]]; for (const [o, s, y] of all) box(o, s, y); }
     if (S.stack > .01) for (const y of [1.65, 3.3]) box([0, y * S.stack, 0], [1.5, 1, 1.1], S.turn, 0, false);
     box([0, 0, 0], [1.5, 1, 1.1], S.turn, S.tilt, true);
-    g.fillStyle = red; g.font = '600 15px Gabarito, system-ui, sans-serif'; g.textBaseline = 'bottom'; if (eyeY > 24 && eyeY < h - 10) g.fillText('Your eye level', 18, eyeY - 7);
+    g.fillStyle = red; g.font = '600 15px "Open Sans", system-ui, sans-serif'; g.textBaseline = 'bottom'; if (eyeY > 24 && eyeY < h - 10) g.fillText('Your eye level', 18, eyeY - 7);
   };
   return board(el, S, paint, ontouch, (dx, dy) => { S.turn = ((S.turn + dx * .4 + 540) % 360) - 180; S.eye = clamp(S.eye + dy * .012, .06, 4.4); });
 };
